@@ -1,0 +1,1 @@
+# Einar🤪 - Tölvubraut🤓 - Tækniskólinn💾
