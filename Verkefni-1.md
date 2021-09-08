@@ -1,7 +1,7 @@
 Bjó til logo, nafnsjald og kassa fyrir Arduino.
 
 ---
-Notuðum CNC Tabbed Box Maker extensionið fyrir kassan
+Notuðum CNC Tabbed Box Maker extensionið fyrir kassan (Mælingar fyrir neðan)
 
 ### ![Mælingar](https://github.com/Myuoh/vebsmidja1/blob/main/m%C3%A6lingar.PNG)
 
