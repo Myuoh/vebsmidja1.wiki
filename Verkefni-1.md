@@ -10,6 +10,7 @@ Notuðum CNC Tabbed Box Maker extensionið fyrir kassan (Mælingar fyrir neðan)
 
 
 ## [Kassi](https://github.com/Myuoh/vebsmidja1/blob/main/20210908_212306.jpg)
+Arduinoinn passar mjög vel ofan í kassan.
 
 
 ## [Nafnspjald](https://github.com/Myuoh/vebsmidja1/blob/main/20210908_212235.jpg)
