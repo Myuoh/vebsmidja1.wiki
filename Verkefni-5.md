@@ -13,3 +13,6 @@
 2. Nonpolarized(NPD) rafþéttar hafa ekki sérstakan "ás" fyrir + og -. Polarized(PD) hafa sérstakan + og - enda.
 3. 
 
+***
+5.4 Skrefmótorar (stepper motors)
+
