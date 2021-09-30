@@ -22,6 +22,4 @@
 
 ***
 
-Ég fékk þetta ekki til að virka
-
-
+[Myndband af þessu að virka](https://github.com/Myuoh/vebsmidja1/blob/main/20210930_115614_1_1_1.mp4)
