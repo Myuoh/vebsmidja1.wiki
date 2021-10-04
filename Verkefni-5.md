@@ -37,3 +37,24 @@
 
 ***
 ## 5.8
+![](https://github.com/Myuoh/vebsmidja1/blob/main/%C3%BAtreikningur%20ms%20paint.PNG)
+
+
+***
+## 5.9
+
+1. 20kg
+
+
+***
+## 5.10
+((60/12)*(60/12)) = 25
+1. 25 Nm  1*25
+2. 40 rpm 1000/25
+
+***
+
+## 5.11
+
+Línuritið sýnir hlutfall af krafti sem manni vantar gegn þyngd.
+meiri þyngd meiri orkunotkun
