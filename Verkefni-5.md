@@ -11,8 +11,17 @@
 ## 5.3 Rafþéttar
 1. batterí notar efnahvarf til að búa til rafmagnsorku en rafþéttar safna saman raforku til að nota.
 2. Nonpolarized(NPD) rafþéttar hafa ekki sérstakan "ás" fyrir + og -. Polarized(PD) hafa sérstakan + og - enda.
-3. 
+3. mótorar þurfa mikla orku sem rafþéttar geta hjálpað með
 
 ***
-5.4 Skrefmótorar (stepper motors)
+## 5.4 Skrefmótorar (stepper motors)
+1. gerði í tíma áður en við áttum að taka upp myndband
+
+***
+## 5.5 
+1. free current segir hversu marga ampera mótorinn tekur undir engu stressi
+2. stall current segir hversu marga ampera mótorinn tekur þegar armurinn er fastur t.d. ef maður heldur honum frá því að hreyfa sig
+
+***
+##5.6
 
