@@ -23,5 +23,17 @@
 2. stall current segir hversu marga ampera mótorinn tekur þegar armurinn er fastur t.d. ef maður heldur honum frá því að hreyfa sig
 
 ***
-##5.6
+## 5.6 
+1. Á hvaða spennusviði vinnur hann?: 3-12 V
+2. Hver er hámarkssnúningshraði RPM (m.v. 6V)?: 11500 rpm
+3. Hver er lausagangs straumur (free run current) við 6V?: 70 mA
+4. Hver er hámarksstraumur (stall current) við 6V?: 800 mA
+5. Hver er þvermál öxuls: 2mm
 
+***
+## 5.7
+
+1. snúningsvægi (torque) er snúningskraftur mótora, því hærra torque því kröftugri er mótorinn.
+
+***
+## 5.8
